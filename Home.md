@@ -113,6 +113,8 @@
    ```
 
 **Results Panel** _slots argument needs to be a table. slots[i].state can be 0 or 2 for "not selected" and 1 or 3 for "selected".
+![image](https://github.com/user-attachments/assets/c354ff3d-be09-45f2-b9ee-268c32169c90)
+
 * Parameter
    * subtitle **string** Text of sub title
    * slots **table** Argument needs to be a table. slots[i].state can be 0 or 2 for "not selected" and 1 or 3 for "selected".
@@ -142,6 +144,8 @@
    ```
 
 **Mission Info Panel**
+![image](https://github.com/user-attachments/assets/cd71b95c-9a98-4df1-b4ca-67e5f5f9587f)
+
 * Parameter
    * data **table**<string, string, string, boolean, string, integer, integer, string>: { name, type, percentage, rockstarVerified, playersRequired, rp, cash, time }
    * x **integer** X position on screen
@@ -174,6 +178,8 @@
    showMissionInfoPanel:Stop()
    ```
 **Heist**
+![image](https://github.com/user-attachments/assets/9e358ec9-91e1-4b8f-b26f-78d14fa83fd5)
+
 * Parameter
    * initialText **table**<string, string, string>: { missionTextLabel, passFailTextLabel, messageLabel }
    * dataTable **table**
@@ -234,6 +240,8 @@
    ```
 
 **Credit Block** You can add a role, and how many people you want. 8 _waitTimeSeconds should be the standard.
+![image](https://github.com/user-attachments/assets/39caa104-a1de-407b-9a00-db804e2dddf9)
+
 * Parameter
    * role **string**
    * nameString **string**
@@ -270,6 +278,8 @@
    ```
 
 ***Title***
+![image](https://github.com/user-attachments/assets/f20c4ae2-daa8-4f22-98f5-4b9270cd187d)
+
 * Parameter
    * title **string** Text of title
 * Call by event no return value
@@ -282,6 +292,9 @@
    ```
 
 **Save**
+![image](https://github.com/user-attachments/assets/8a898d7f-1502-4751-8193-01ea51679340)
+![image](https://github.com/user-attachments/assets/6b2fec30-9696-495d-ba58-b57286873607)
+
 * Parameter
    * subtitle **string** Text of sub title
    * saveType **integer** 1-2
@@ -299,6 +312,8 @@
    ```
 
 **Shutter**
+![image](https://github.com/user-attachments/assets/5a8a4a8a-157f-4299-bc0b-f4903b5ff9db)
+
 * Parameter
    * waitTime **integer** 1-inf How long show on screen in second
    * playSound **boolean** Play sound?
@@ -314,6 +329,8 @@
    ```
 
 **Ware House**
+![image](https://github.com/user-attachments/assets/8e25c82c-0fa2-4948-98fb-0c1679f0af77)
+
 * Parameter
    * waitTime **integer** 1-inf How long show on screen in second
    * playSound **boolean** Play sound?
@@ -329,6 +346,8 @@
    ```
 
 **Music Studio Monitor**
+![image](https://github.com/user-attachments/assets/2c9a8934-d034-4052-b9b8-b96c3ddf8cd0)
+
 * Parameter
    * state **integer** 0 = OFF, 1 = EDIT, 2 = PLAY
    * waitTime **integer** 1-inf How long show on screen in second
@@ -344,6 +363,8 @@
    ```
 
 **Game Feed**
+![image](https://github.com/user-attachments/assets/e3f6cb03-777e-4c3f-b4fd-53e136a370d6)
+
 * Parameter
    * title **string** Text of title
    * subtitle **string** Text of sub title
